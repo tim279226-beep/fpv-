@@ -1,0 +1,21 @@
+{
+  "fpv_buzz": {
+    "subtitle": "subtitles.uavmod.fpv_buzz",
+    "sounds": [
+      {
+        "name": "uavmod:fpv_buzz",
+        "stream": false
+      }
+    ]
+  },
+  "shahed_engine": {
+    "subtitle": "subtitles.uavmod.shahed_engine",
+    "sounds": [
+      {
+        "name": "uavmod:shahed_engine",
+        "stream": false
+      }
+    ]
+  }
+}
+

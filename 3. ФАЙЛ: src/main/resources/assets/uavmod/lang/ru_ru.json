@@ -1,0 +1,13 @@
+{
+  "item.uavmod.drone_monitor": "Монитор управления БПЛА",
+  "item.uavmod.fpv_drone_item": "FPV-дрон",
+  "item.uavmod.shahed_drone_item": "БПЛА Шахед",
+  "item.uavmod.lyutyi_drone_item": "БПЛА Лютый",
+  "item.uavmod.fp1_drone_item": "БПЛА FP-1",
+  "block.uavmod.catapult_launcher": "Пусковая установка (катапульта)",
+  "entity.uavmod.fpv_drone": "FPV-дрон",
+  "entity.uavmod.shahed_drone": "БПЛА Шахед",
+  "entity.uavmod.lyutyi_drone": "БПЛА Лютый",
+  "entity.uavmod.fp1_drone": "БПЛА FP-1"
+}
+
